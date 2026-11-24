@@ -17,9 +17,10 @@
   </header>
 
   <h1>Privacy Policy</h1>
-  <p class="lede">Effective November 24, 2026 · Updated for Studio, NOKTUR Pro subscriptions, the Light clock and light alerts</p>
+  <!-- Set the date to the day the release with crash reports and usage stats goes out. -->
+  <p class="lede">Effective November 25, 2026 · Updated for crash reports and optional usage stats</p>
 
-  <div class="card"><p><strong>In short:</strong> Your photos, videos, recipes and settings stay on your iPhone. NOKTUR has no account, no ads and no tracking. It connects to the internet only to ask Apple's App Store whether a newer version of NOKTUR is out, and to sell and check NOKTUR Pro, through RevenueCat, which receives a random ID, your NOKTUR Pro purchase history and basic details about your iPhone, never your photos, recipes or settings.</p></div>
+  <div class="card"><p><strong>In short:</strong> Your photos, videos, recipes and settings stay on your iPhone. NOKTUR has no account, no ads and no tracking. It connects to the internet only to ask Apple's App Store whether a newer version of NOKTUR is out; to sell and check NOKTUR Pro, through RevenueCat; to send crash reports, through Sentry, which you can switch off; and, only if you say yes, to send anonymous usage stats, through PostHog. None of them ever receives your photos, recipes, location or anything that names you.</p></div>
 
   <h2>What NOKTUR uses, and why</h2>
   <ul>
@@ -53,10 +54,14 @@
   <p>When you share a recipe card, you choose where it goes with the iOS share sheet. NOKTUR does not send it anywhere itself. A card holds the recipe's settings and a small sample picture: the camera's view at the time you share it, or the photo you chose in Studio. An exported LUT file holds only the recipe's colour. Exhibit pages are saved to your photo library, and shared only where you send them.</p>
 
   <h2>Crash reports</h2>
-  <p>If you have turned on <em>Share With App Developers</em> in iOS Settings, Apple may send us anonymous crash reports and usage statistics. They do not identify you, and we receive nothing else.</p>
+  <p>When NOKTUR crashes, freezes or is closed by iOS for using too much memory, it sends a crash report to <a href="https://sentry.io">Sentry</a>, so we can fix problems we can't reproduce on our own iPhone. A report holds where in NOKTUR's code the problem happened; the last few steps before it inside NOKTUR (such as switching mode, choosing a recipe or saving a photo); your iPhone's model, iOS version, free memory and storage; and NOKTUR's version. It holds no photos, no recipe names you typed, no location, no screenshots and no ID of ours, and Sentry is told not to keep your IP address. Reports are stored in the European Union. Crash reports are on unless you switch them off in MENU › Crash reports. See <a href="https://sentry.io/privacy/">Sentry's privacy policy</a>.</p>
+  <p>If you have turned on <em>Share With App Developers</em> in iOS Settings, Apple may also send us anonymous crash reports and usage statistics.</p>
+
+  <h2>Usage stats</h2>
+  <p>NOKTUR asks once, after your first photo, whether you'd like to share anonymous usage stats. Only if you say yes, it sends <a href="https://posthog.com">PostHog</a> a note when you use a feature: a photo or video taken (with the mode, built-in recipe and lens), a recipe or guide chosen, Studio opened or a photo saved there, an Exhibit page shared, a LUT exported, the NOKTUR Pro panel opened and whether a purchase went through, and when the app is opened or installed. Your own recipes appear only as "custom", never by name. The notes carry a random ID made on your iPhone, your iPhone's model, iOS version, language and NOKTUR's version, never your photos, location, or anything that names you. They are stored in the European Union and not used to track you across other apps. You can switch usage stats on or off at any time in MENU › Usage stats; switching off stops them at once and forgets the random ID. See <a href="https://posthog.com/privacy">PostHog's privacy policy</a>.</p>
 
   <h2>Children</h2>
-  <p>NOKTUR collects nothing about anyone, including children, beyond the purchase record described above.</p>
+  <p>NOKTUR collects nothing about anyone, including children, beyond the purchase record, crash reports and optional usage stats described above, none of which identifies anyone.</p>
 
   <h2>Changes</h2>
   <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
